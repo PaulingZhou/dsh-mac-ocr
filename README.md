@@ -97,8 +97,6 @@ swiftc -O macocr.swift -o macocr
 
 ## 分享给其他人
 
-- 直接发本目录的 zip（含 arm64 预编译 macocr），或推到 GitHub 让大家
-  `git clone` 后按上面三步安装。
 - Intel Mac 用户无需预编译版，install.sh 会自动用 swiftc 重新编译。
 - 遇到定位不到适配器的情况，多半是 DSH 装在非标准位置，用
   `DSH_LLM_DEEPSEEK_INDEX` 指一下即可。
