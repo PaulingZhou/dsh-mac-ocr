@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# 编译缓存（受限环境编译 macocr 时产生）
+.build-cache/
+
+# 补丁备份文件
+*.dsh-macocr.bak
